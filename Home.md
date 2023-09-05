@@ -1,6 +1,6 @@
 Welcome to the INF2001-TeamprojectP9Grp6p6 wiki!
 
-Meet our team:
+Meet our team:\
 Ivan Ng Say Mun(denmire) -- Team Lead
 Casanas Joseph Christopher Cortes (JcCassano) -- Full Stack
 Carmen Wong Jiawen (2201680) -- QA Engineer

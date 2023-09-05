@@ -29,7 +29,7 @@ manager before proceeding with the rejection
     * lock updating of availability to prevent confusion when planning? (eg. lock from thurs - sunday or lock upcoming week's availability)
 5. Make their assignments such that staff should not need to travel between routes and planes do not stay on the ground for more than three hours
     * clarify what does it mean that they should not need to travel between routes? (eg switch terminals? switch boarding gates? switch airports?)
-        * * based on manpower constraints, there might be issues here tho
+        * based on manpower constraints, there might be issues here tho
     * less than 3 hours of waiting time (parking time? what is it doing? does it include right after landing/arriving?)
 6. Indication of being unable to fulfil assigned jobs
     * requires popup warning of having discussed this w their manager?

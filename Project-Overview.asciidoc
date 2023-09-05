@@ -1,0 +1,4 @@
+1. Improve employees’ quality of life through the usage of  web application
+2. Provide a user-friendly web application for work allocation
+3. Display comprehensive information, including staff availability, assigned workload, work preferences, and location for a given date, to facilitate informed decision-making.
+
